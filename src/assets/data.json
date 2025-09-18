@@ -1,0 +1,12 @@
+[
+  {
+    "id": 1,
+    "img": "/knifr.jpg",
+    "title": "Knife",
+    "des": "Sharp stainless steel knife",
+    "price": "₹199",
+    "off": "399",
+    "pre": "50%off",
+    "offer": "Bank offer"
+  }
+]
